@@ -1,0 +1,14 @@
+kk: # ← your profile name
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: ZODPYSU-VZC14756
+      user: TRIALDB
+      password: Snflearn@12345
+      role: ACCOUNTADMIN
+      database: SNOWFLAKE_SAMPLE_DATA
+      warehouse: COMPUTE_WH
+      schema: public
+      threads: 1
+      client_session_keep_alive: false
